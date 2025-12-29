@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "policyNumber": "POL-2024-1",
+    "propertyAddress": "Av. Santa Fe 1234, Palermo, Buenos Aires",
+    "coverageAmount": 350000,
+    "startDate": "2024-01-15",
+    "endDate": "2025-01-14"
+  },
+  {
+    "id": "2",
+    "policyNumber": "POL-2024-2",
+    "propertyAddress": "Av. Corrientes 2456, Balvanera, Buenos Aires",
+    "coverageAmount": 520000,
+    "startDate": "2024-02-01",
+    "endDate": "2025-01-31"
+  },
+  {
+    "id": "3",
+    "policyNumber": "POL-2024-3",
+    "propertyAddress": "Calle Florida 789, Microcentro, Buenos Aires",
+    "coverageAmount": 425000,
+    "startDate": "2024-03-10",
+    "endDate": "2025-03-09"
+  },
+  {
+    "id": "4",
+    "policyNumber": "POL-2024-4",
+    "propertyAddress": "Av. Libertador 3210, Recoleta, Buenos Aires",
+    "coverageAmount": 380000,
+    "startDate": "2023-06-20",
+    "endDate": "2024-06-19"
+  },
+  {
+    "id": "5",
+    "policyNumber": "POL-2024-5",
+    "propertyAddress": "Av. del Libertador 5432, Belgrano, Buenos Aires",
+    "coverageAmount": 680000,
+    "startDate": "2024-04-05",
+    "endDate": "2025-04-04"
+  },
+  {
+    "id": "6",
+    "policyNumber": "POL-2024-6",
+    "propertyAddress": "Av. Cabildo 1876, Núñez, Buenos Aires",
+    "coverageAmount": 475000,
+    "startDate": "2024-05-12",
+    "endDate": "2025-05-11"
+  },
+  {
+    "id": "7",
+    "policyNumber": "POL-2024-7",
+    "propertyAddress": "Juana Manso 147, Puerto Madero, Buenos Aires",
+    "coverageAmount": 550000,
+    "startDate": "2024-01-20",
+    "endDate": "2025-01-19"
+  },
+  {
+    "id": "8",
+    "policyNumber": "POL-2024-8",
+    "propertyAddress": "Defensa 258, San Telmo, Buenos Aires",
+    "coverageAmount": 410000,
+    "startDate": "2024-07-01",
+    "endDate": "2025-06-30"
+  }
+]

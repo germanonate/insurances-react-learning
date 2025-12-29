@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary: 0 51 14; /* #00330e in RGB */
+    --primary-hover: 0 77 21; /* #004d15 in RGB */
+  }
+}
+
+@layer utilities {
+  .bg-primary {
+    background-color: rgb(var(--primary));
+  }
+  .text-primary {
+    color: rgb(var(--primary));
+  }
+  .bg-primary-hover {
+    background-color: rgb(var(--primary-hover));
+  }
+  .hover\:bg-primary-hover:hover {
+    background-color: rgb(var(--primary-hover));
+  }
+}

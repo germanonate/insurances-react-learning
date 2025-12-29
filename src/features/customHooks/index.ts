@@ -1,0 +1,1 @@
+export { CustomHooksPage } from './pages/CustomHooksPage';
